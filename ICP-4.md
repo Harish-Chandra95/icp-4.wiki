@@ -1,4 +1,4 @@
-                                                       **  ICP 4**
+                                                        ICP 4
 
 **Harish Chandra Jyoshi**
 
@@ -12,11 +12,11 @@ Screenshots of the android app and source code
 
 ![](https://github.com/Harish-Chandra95/icp-4/blob/master/Documentation/login%20java%201.PNG)
 
-2. Screenshot of translate page
+2. Screenshot of translate page code 1
 
 ![](https://github.com/Harish-Chandra95/icp-4/blob/master/Documentation/translate%20activity%201.PNG)
 
-3. Screenshot of translate page code
+3. Screenshot of translate page code 2
 
 ![](https://github.com/Harish-Chandra95/icp-4/blob/master/Documentation/translate%20activity%202.PNG)
 
